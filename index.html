@@ -323,6 +323,18 @@
     .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
     .chip { font-family: var(--sans); font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; }
     .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .card-pres + .uso { margin: 0 0 16px; }
+    .uso { border: 1px solid var(--rule-soft); border-radius: 6px; font-size: 14px; line-height: 1.5; color: var(--ink); }
+    .more-products .uso { margin-top: 14px; }
+    .uso summary { cursor: pointer; padding: 11px 14px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    .uso summary::-webkit-details-marker { display: none; }
+    .uso summary::after { content: "+"; font-size: 20px; line-height: 1; color: var(--accent); margin-left: auto; }
+    .uso[open] summary::after { content: "−"; }
+    .uso ol { margin: 0; padding: 0 14px 12px 32px; list-style: decimal; }
+    .uso li { margin-bottom: 6px; }
+    .uso-nota { margin: 0 14px 14px; padding: 10px 12px; background: var(--bg-2); border-radius: 4px; font-size: 13px; }
+    .seguridad { margin: 0 0 32px; padding: 14px 18px; background: #fff; border: 1px solid var(--rule-soft); border-radius: 8px; font-size: 14px; line-height: 1.55; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .card-actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .card-actions .btn { flex: 1 1 140px; justify-content: center; padding: 12px 14px; font-size: 13px; }
     .btn-wa { background: #1f9d55; color: #fff; }
@@ -568,6 +580,8 @@
         <button type="button" class="chip" aria-pressed="false" data-chip="accesorios">Accesorios</button>
       </div>
 
+      <p class="seguridad"><strong>Antes de usar cualquier resina:</strong> trabajá en un lugar ventilado, lejos del fuego, con guantes, antiparras y máscara para vapores. Mantené los productos lejos de los chicos. En cada producto tocá “Modo de uso” para ver los pasos. Es una guía general: si el envase dice otra cosa, seguí el envase.</p>
+
       <div class="cat-block" data-cat="resinas">
       <span class="cat-label">Resinas y catalizadores</span>
       <div class="product-grid">
@@ -583,6 +597,7 @@
             <h3 class="card-title">Resina Epoxi para pisos</h3>
             <p class="card-desc">Sistema epoxi de dos componentes, mezcla 2:1 (A:B). Autonivelante, acabado brillante, sin solventes y bajo olor. Rinde 4 m² por litro por mano.</p>
             <div class="card-pres"><span class="pres">1 L · 4 m²</span><span class="pres">4 L · 16 m²</span><span class="pres">10 L · 40 m²</span><span class="pres">20 L · 80 m²</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Resina Epoxi para pisos</span></summary><ol><li>Prepará el piso: firme, limpio, bien seco y sin grasa ni polvo. Si es liso o cerámico, lijalo para que agarre.</li><li>Mezclá 2 partes de A con 1 de B. Revolvé despacio unos 3 minutos, raspando fondo y paredes.</li><li>Volcá la mezcla enseguida y extendela con rodillo. Prepará solo lo que vas a usar en el momento.</li><li>Dejá pasar unas 4 horas entre mano y mano.</li><li>Esperá 72 horas antes de que pasen vehículos.</li></ol><p class="uso-nota"><strong>Importante:</strong> Rinde 4 m² por litro por mano. No apliques sobre pisos húmedos.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Resina Epoxi para pisos" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Resina Epoxi para pisos" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Resina%20Epoxi%20para%20pisos%20y%20ver%20los%20colores%20disponibles." target="_blank" rel="noopener">Ver colores</a></div>
           </div>
         </article>
@@ -596,6 +611,7 @@
             <h3 class="card-title">Resina Náutica Común</h3>
             <p class="card-desc">Preacelerada, ideal para trabajos en fibra de vidrio náuticos e industriales. Alto rendimiento.</p>
             <div class="card-pres"><span class="pres">1 kg</span><span class="pres">5 kg</span><span class="pres">10 kg</span><span class="pres">20 kg</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Resina Náutica Común</span></summary><ol><li>Lijá y limpiá la superficie. Si trabajás en molde, aplicá antes cera desmoldante.</li><li>Ya viene preacelerada: no le agregues cobalto.</li><li>Agregá Catalizador MEK: entre 1 y 2 % del peso de la resina (10 a 20 g por kg). Con calor, usá menos; con frío, más.</li><li>Mezclá bien y mojá la fibra con pincel o rodillo, capa por capa.</li><li>Sacá las burbujas con el rodillo laminador y dejá curar antes de lijar o desmoldar.</li></ol><p class="uso-nota"><strong>Importante:</strong> Prepará poca cantidad por vez: una vez catalizada, endurece en minutos.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Resina Náutica Común" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Resina Náutica Común" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Resina%20N%C3%A1utica%20Com%C3%BAn." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -611,6 +627,7 @@
             <h3 class="card-title">Resina poliéster común</h3>
             <p class="card-desc">Resina poliéster sin preacelerar, para laminados con fibra de vidrio. Se usa con acelerador de cobalto y Catalizador MEK.</p>
             <div class="card-pres"><span class="pres">1 kg</span><span class="pres">5 kg</span><span class="pres">10 kg</span><span class="pres">20 kg</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Resina poliéster común</span></summary><ol><li>Lijá y limpiá la superficie. Si trabajás en molde, aplicá antes cera desmoldante.</li><li>Agregá primero el acelerador de cobalto a la resina, en la dosis indicada para tu envase, y mezclá hasta que el color quede parejo.</li><li>Recién después: agregá Catalizador MEK: entre 1 y 2 % del peso de la resina (10 a 20 g por kg). Con calor, usá menos; con frío, más.</li><li>Mojá la fibra con pincel o rodillo, capa por capa.</li><li>Sacá las burbujas con el rodillo laminador y dejá curar.</li></ol><p class="uso-nota"><strong>Importante:</strong> Nunca juntes el catalizador con el acelerador de cobalto puros: la reacción es violenta y puede causar fuego o explosión.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Resina poliéster común" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Resina poliéster común" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Resina%20poli%C3%A9ster%20com%C3%BAn." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -624,6 +641,7 @@
             <h3 class="card-title">Resina Epoxi Bijou</h3>
             <p class="card-desc">Sistema bicomponente que se mezcla 2:1 (dos partes de A por una de B), para bijouterie, encapsulados y piezas chicas. Excelente adherencia y resistencia química.</p>
             <div class="card-pres"><span class="pres">150 ml: 100 A + 50 B</span><span class="pres">750 ml: 500 A + 250 B</span><span class="pres">1,5 L: 1 L A + 500 ml B</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Resina Epoxi Bijou</span></summary><ol><li>Trabajá en un lugar templado, seco y sin polvo, con el molde limpio.</li><li>Medí 2 partes de A y 1 de B. Respetá la proporción: si no, no endurece bien.</li><li>Revolvé despacio unos 3 minutos, raspando fondo y paredes, para no meter aire.</li><li>Si usás pigmento, agregalo de a poco y mezclá.</li><li>Volcá en el molde, pinchá las burbujas y tapá la pieza hasta que cure.</li></ol><p class="uso-nota"><strong>Importante:</strong> No calientes la mezcla para apurarla y evitá volcar mucho espesor de una vez: levanta temperatura.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Resina Epoxi Bijou" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Resina Epoxi Bijou" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Resina%20Epoxi%20Bijou." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -638,6 +656,7 @@
             <h3 class="card-title">Resina Cristal</h3>
             <p class="card-desc">Alta transparencia. Ideal para encapsulados, bijouterie, decoración y arte resinado. Disponible en versión epoxi y en versión poliéster: contanos tu proyecto y te decimos cuál conviene.</p>
             <div class="card-pres"><span class="pres">1 kg</span><span class="pres">5 kg</span><span class="pres">20 kg</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Resina Cristal</span></summary><ol><li>Fijate qué versión compraste: la epoxi y la poliéster se preparan distinto.</li><li>Versión epoxi: mezclá Parte A y Parte B en la proporción que indica el envase.</li><li>Versión poliéster: lleva Catalizador MEK, en la dosis que indica el envase.</li><li>Revolvé despacio para no hacer burbujas y volcá en el molde limpio, por capas finas.</li><li>Tapá la pieza para que no le caiga polvo y dejá curar antes de desmoldar.</li></ol><p class="uso-nota"><strong>Importante:</strong> Hacé una prueba chica antes de la pieza final.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Resina Cristal" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Resina Cristal" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Resina%20Cristal." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -654,6 +673,7 @@
             <h3 class="card-title">Gelcoat</h3>
             <p class="card-desc">Capa de color a base de resina para terminar embarcaciones. Viene con catalizador, acelerador y antitacking, que evita que la superficie quede pegajosa. Rinde 3 m².</p>
             <div class="card-pres"><span class="pres">Blanco</span><span class="pres">Negro</span><span class="pres">Gris</span><span class="pres">Celeste</span><span class="pres">Azul</span><span class="pres">Otros colores: consultar</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Gelcoat</span></summary><ol><li>Lijá y limpiá la superficie. Tiene que estar seca y sin cera ni grasa.</li><li>Revolvé bien la lata. Agregá el acelerador y mezclá hasta que quede parejo.</li><li>Si es la última mano, sumá el antitacking y mezclá: evita que quede pegajoso.</li><li>Al final agregá el catalizador, mezclá y aplicá enseguida con pincel, rodillo o soplete.</li><li>Dejá curar antes de lijar y pulir.</li></ol><p class="uso-nota"><strong>Importante:</strong> Usá las cantidades que vienen en el kit; rinde 3 m². Nunca juntes el catalizador con el acelerador de cobalto puros: la reacción es violenta y puede causar fuego o explosión.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Gelcoat" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Gelcoat" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Gelcoat.%20Color%3A%20" target="_blank" rel="noopener">Ver colores</a></div>
           </div>
         </article>
@@ -667,6 +687,7 @@
             <h3 class="card-title">Catalizador MEK</h3>
             <p class="card-desc">Peróxido de metil etil cetona. Iniciador de curado para resinas poliéster. Alta pureza.</p>
             <div class="card-pres"><span class="pres">30ml</span><span class="pres">50ml</span><span class="pres">100ml</span><span class="pres">1L</span><span class="pres">5L</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Catalizador MEK</span></summary><ol><li>Pesá la resina que vas a usar en el momento.</li><li>Calculá entre 1 y 2 % de ese peso: 10 a 20 g por cada kg de resina.</li><li>Agregalo siempre a la resina ya acelerada y mezclá bien, llegando al fondo.</li><li>Aplicá enseguida: la resina empieza a endurecer en minutos.</li></ol><p class="uso-nota"><strong>Importante:</strong> Quema la piel y puede dañar los ojos de forma grave: usá guantes y antiparras. Si te salpica un ojo, lavá con agua al menos 15 minutos y andá a una guardia. Nunca juntes el catalizador con el acelerador de cobalto puros: la reacción es violenta y puede causar fuego o explosión.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Catalizador MEK" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Catalizador MEK" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Catalizador%20MEK." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -681,6 +702,7 @@
             <h3 class="card-title">Acelerador de Cobalto 2%</h3>
             <p class="card-desc">Reduce el tiempo de gelificación. Formulado al 2% para mayor control en el proceso de curado.</p>
             <div class="card-pres"><span class="pres">30ml</span><span class="pres">50ml</span><span class="pres">100ml</span><span class="pres">1L</span><span class="pres">5L</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Acelerador de Cobalto 2%</span></summary><ol><li>Usalo solo con resina poliéster sin preacelerar.</li><li>Agregalo a la resina antes que el catalizador, en la dosis indicada para tu resina.</li><li>Mezclá hasta que el color quede parejo.</li><li>Recién ahí agregá el Catalizador MEK y volvé a mezclar.</li></ol><p class="uso-nota"><strong>Importante:</strong> Nunca juntes el catalizador con el acelerador de cobalto puros: la reacción es violenta y puede causar fuego o explosión. Guardalos separados.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Acelerador de Cobalto 2%" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Acelerador de Cobalto 2%" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Acelerador%20de%20Cobalto." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -701,6 +723,7 @@
             <h3 class="card-title">Tela de fibra de vidrio</h3>
             <p class="card-desc">Disponible por metro o rollo. Refuerzo estructural liviano para todo tipo de laminados.</p>
             <div class="card-pres"><span class="pres">Por metro</span><span class="pres">Por rollo</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Tela de fibra de vidrio</span></summary><ol><li>Cortá los paños a medida, con unos centímetros de sobra.</li><li>Dale una mano de resina catalizada a la superficie.</li><li>Apoyá la tela y mojala con más resina hasta que quede transparente.</li><li>Pasá el rodillo laminador para sacar el aire. Repetí por capas.</li></ol><p class="uso-nota"><strong>Importante:</strong> Usá guantes, mangas largas y barbijo al cortarla.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Tela de fibra de vidrio" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Tela de fibra de vidrio" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Tela%20de%20fibra." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -715,6 +738,7 @@
             <h3 class="card-title">Fibra de vidrio 300/450</h3>
             <p class="card-desc">Mat de fibra cortada. Gramajes 300 y 450 g/m² para laminados estándar e industriales.</p>
             <div class="card-pres"><span class="pres">300 g/m²</span><span class="pres">450 g/m²</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Fibra de vidrio 300/450</span></summary><ol><li>Cortá o desgarrá el mat a medida.</li><li>Dale una mano de resina catalizada a la superficie.</li><li>Apoyá el mat y mojalo de a toques, sin arrastrar, hasta que quede transparente.</li><li>Pasá el rodillo laminador para sacar el aire y seguí con la próxima capa.</li></ol><p class="uso-nota"><strong>Importante:</strong> Usá guantes, mangas largas y barbijo al cortarlo.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Fibra de vidrio 300/450" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Fibra de vidrio 300/450" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Fibra%20de%20vidrio%20300/450." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -729,6 +753,7 @@
             <h3 class="card-title">Corematt</h3>
             <p class="card-desc">Material de núcleo para sándwich estructural. Reduce peso y aumenta la rigidez de la pieza.</p>
             <div class="card-pres"><span class="pres">Por metro</span><span class="pres">Por rollo</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Corematt</span></summary><ol><li>Hacé primero una o más capas de fibra con resina.</li><li>Cortá el Corematt a medida y apoyalo sobre la capa todavía fresca.</li><li>Mojalo con resina catalizada hasta que se impregne por completo.</li><li>Pasá el rodillo sin aplastarlo y cerrá con otra capa de fibra.</li></ol><p class="uso-nota"><strong>Importante:</strong> Va siempre entre capas de fibra, no como terminación.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Corematt" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Corematt" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20Corematt." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -743,6 +768,7 @@
             <h3 class="card-title">Roving</h3>
             <p class="card-desc">Fibra de vidrio roving para refuerzo de laminados. Consultanos presentaciones.</p>
             <div class="card-pres"><span class="pres">Consultar presentaciones</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Roving</span></summary><ol><li>Cortá el roving al largo que necesites.</li><li>Mojalo bien con resina catalizada.</li><li>Colocalo en la dirección donde la pieza hace más fuerza.</li><li>Pasá el rodillo laminador para sacar el aire y cubrí con mat o tela.</li></ol><p class="uso-nota"><strong>Importante:</strong> Usá guantes y barbijo al cortarlo.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Roving" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Roving" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Roving%20de%20fibra%20de%20vidrio." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -763,6 +789,7 @@
             <h3 class="card-title">Rodillo laminador</h3>
             <p class="card-desc">Para aplicación y desgasificación de laminados. Elimina burbujas en fibra y resina.</p>
             <div class="card-pres"><span class="pres">Varios tamaños</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Rodillo laminador</span></summary><ol><li>Usalo con la fibra ya mojada y la resina todavía líquida.</li><li>Pasalo con presión suave, del centro hacia los bordes, para empujar el aire hacia afuera.</li><li>Repetí en cada capa hasta que no queden burbujas blancas.</li><li>Limpialo antes de que la resina endurezca.</li></ol></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Rodillo laminador" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Rodillo laminador" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20rodillo." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -777,6 +804,7 @@
             <h3 class="card-title">Limpiador de resina</h3>
             <p class="card-desc">Solvente especializado para limpieza de herramientas y superficies con resina sin curar.</p>
             <div class="card-pres"><span class="pres">Varios formatos</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Limpiador de resina</span></summary><ol><li>Sacá el exceso de resina con un trapo o papel.</li><li>Mojá un trapo o la herramienta con limpiador y frotá.</li><li>Repetí si hace falta y dejá secar bien antes de volver a usarla.</li></ol><p class="uso-nota"><strong>Importante:</strong> Solo saca resina sin curar. Es inflamable: usalo ventilado y lejos del fuego. No lo uses para lavarte la piel.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Limpiador de resina" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Limpiador de resina" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20limpiador%20de%20resina." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -791,6 +819,7 @@
             <h3 class="card-title">Diluyente</h3>
             <p class="card-desc">Para ajustar la viscosidad de resinas poliéster. Control preciso de la consistencia del material.</p>
             <div class="card-pres"><span class="pres">Varios formatos</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Diluyente</span></summary><ol><li>Agregalo a la resina poliéster antes del catalizador.</li><li>Sumá de a poquito y mezclá hasta lograr la consistencia que buscás.</li><li>Probá en una cantidad chica antes de preparar todo.</li></ol><p class="uso-nota"><strong>Importante:</strong> De más, debilita la resina. No lo uses con resina epoxi. Es inflamable: usalo ventilado y lejos del fuego.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Diluyente" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Diluyente" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20precio%20de%20diluyente." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -805,6 +834,7 @@
             <h3 class="card-title">Pinceles</h3>
             <p class="card-desc">Pinceles de cerda para aplicar resina y trabajar en laminados.</p>
             <div class="card-pres"><span class="pres">N° 10</span><span class="pres">N° 20</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Pinceles</span></summary><ol><li>Sacá los pelos sueltos antes de empezar.</li><li>Cargá poca resina y aplicá de a toques sobre la fibra, sin arrastrarla.</li><li>Limpialo con limpiador de resina antes de que endurezca.</li></ol></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Pinceles" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Pinceles" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20pinceles%20para%20resina." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -819,6 +849,7 @@
             <h3 class="card-title">Cera desmoldante</h3>
             <p class="card-desc">Facilita el desmolde y protege los moldes.</p>
             <div class="card-pres"><span class="pres">840 g</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Cera desmoldante</span></summary><ol><li>Limpiá y secá bien el molde.</li><li>Pasá una capa fina y pareja con un paño limpio.</li><li>Dejá que se opaque y lustrá con otro paño hasta que brille.</li><li>Repetí varias veces, sobre todo si el molde es nuevo.</li><li>Volvé a encerar cuando la pieza empiece a costar más al desmoldar.</li></ol><p class="uso-nota"><strong>Importante:</strong> No la uses sobre superficies que después vas a pintar o pegar.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Cera desmoldante" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Cera desmoldante" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Cera%20desmoldante." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -833,6 +864,7 @@
             <h3 class="card-title">Adhesivo Tacurú</h3>
             <p class="card-desc">Adhesivo de alto rendimiento para mejorar la adherencia en múltiples superficies. Uso interior y exterior.</p>
             <div class="card-pres"><span class="pres">1 kg</span></div>
+            <details class="uso"><summary>Modo de uso<span class="sr-only"> de Adhesivo Tacurú</span></summary><ol><li>Limpiá la superficie: seca, firme y sin polvo ni grasa.</li><li>Revolvé el producto y aplicá una capa pareja con pincel, rodillo o espátula.</li><li>Dejá secar antes de seguir con el paso siguiente.</li></ol><p class="uso-nota"><strong>Importante:</strong> Si lo vas a usar como base de un piso epoxi, consultanos antes cómo prepararlo.</p></details>
             <div class="card-actions"><a class="btn btn-meli" data-ml="Adhesivo Tacurú" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">Comprar</a><a class="btn btn-wa" data-track="producto" data-product="Adhesivo Tacurú" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20Adhesivo%20Tacur%C3%BA." target="_blank" rel="noopener">Consultar</a></div>
           </div>
         </article>
@@ -843,6 +875,7 @@
         <div>
           <h3>Pigmentos</h3>
           <p>Más de 90 colores compatibles con resinas epoxi. Consultanos presentaciones y precio.</p>
+          <details class="uso"><summary>Modo de uso<span class="sr-only"> de Pigmentos</span></summary><ol><li>Agregá el pigmento a la resina epoxi antes de aplicarla, de a poco.</li><li>Mezclá hasta que el color quede parejo, sin vetas.</li><li>Prepará todo el color junto si el trabajo es grande, para que no cambie el tono.</li></ol><p class="uso-nota"><strong>Importante:</strong> Hacé una muestra chica y dejala curar para ver el color final.</p></details>
         </div>
         <div class="card-actions" style="min-width:min(100%,300px)"><a class="btn btn-ghost" href="#colores">Ver paleta</a><a class="btn btn-wa" data-track="pigmentos" data-product="Pigmentos" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20por%20pigmentos." target="_blank" rel="noopener">Consultar</a></div>
       </div>
