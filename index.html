@@ -13,7 +13,7 @@
   <meta property="og:description" content="Materiales para pisos, mesas, arte con resina, fibra de vidrio y náutica. Local en Tigre y envíos a todo el país." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.barcoplast.com/" />
-  <meta property="og:image" content="https://www.barcoplast.com/kit-piso-epoxi.jpg" />
+  <meta property="og:image" content="https://www.barcoplast.com/portada-piso-epoxi.jpg" />
   <meta property="og:locale" content="es_AR" />
 
   <script type="application/ld+json">
@@ -23,7 +23,7 @@
     "name": "BARCOPLAST",
     "url": "https://www.barcoplast.com/",
     "logo": "https://www.barcoplast.com/logo.png",
-    "image": "https://www.barcoplast.com/kit-piso-epoxi.jpg",
+    "image": "https://www.barcoplast.com/portada-piso-epoxi.jpg",
     "email": "barcoplast@gmail.com",
     "telephone": "+54 11 7114-4557",
     "address": {
@@ -69,7 +69,6 @@
 
     /* ====== IMAGES ====== */
     .brand-logo { height: 38px; width: auto; display: block; }
-    .hero-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -105,6 +104,7 @@
       border-bottom: 1px solid var(--rule-soft);
     }
     .topbar-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; }
+    @media (max-width: 880px), (min-width: 1200px) { .topbar-inner { padding: 16px var(--gutter); } }
     .brand { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: 0.02em; color: var(--ink); }
     .brand-mark {
       width: 42px; height: 42px;
@@ -131,14 +131,20 @@
     @media (max-width: 880px) { .nav { display: none; } .topbar .label-long { display: none; } .brand .est { display: none; } }
 
     /* ========= HERO ========= */
-    .hero { position: relative; padding: clamp(60px, 9vw, 110px) 0 clamp(40px, 6vw, 80px); }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(30px, 6vw, 80px); align-items: center; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; }
-    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
-    .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(50px, 7.5vw, 104px); line-height: 0.92; letter-spacing: -0.015em; margin: 0 0 28px; color: var(--ink); }
-    .hero h1 em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--accent); font-size: 0.92em; }
-    .hero p.lead { font-size: clamp(16px, 1.4vw, 19px); color: var(--ink-soft); max-width: 520px; margin: 0 0 36px; line-height: 1.6; }
+    .hero { position: relative; overflow: hidden; background: var(--ink); color: #fff; padding: 0; display: flex; align-items: center; min-height: min(78vh, 720px); }
+    .hero .wrap { width: 100%; padding-top: clamp(64px, 9vw, 110px); padding-bottom: clamp(64px, 9vw, 110px); }
+    .hero-bg { position: absolute; inset: 0; background: url("portada-piso-epoxi.jpg") 70% 50% / cover; }
+    .hero-bg video { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; display: block; }
+    .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,30,46,0.94) 0%, rgba(15,30,46,0.82) 42%, rgba(15,30,46,0.30) 100%); }
+    .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(42px, 5.6vw, 76px); line-height: 1; margin: 0 0 24px; max-width: 13em; text-wrap: balance; }
+    .hero p.lead { font-size: clamp(16px, 1.4vw, 19px); color: rgba(255,255,255,0.86); max-width: 540px; margin: 0 0 34px; line-height: 1.6; }
     .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero .btn-primary:hover { background: #fff; color: var(--ink); }
+    .hero .btn-ghost { color: #fff; border-color: rgba(255,255,255,0.6); }
+    .hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+    .hero-ml { display: inline-block; margin-top: 22px; font-size: 14px; color: rgba(255,255,255,0.86); text-decoration: underline; text-underline-offset: 4px; }
+    .hero-ml:hover { color: #fff; }
+    @media (max-width: 880px) { .hero { min-height: 0; } .hero-bg::after { background: linear-gradient(180deg, rgba(15,30,46,0.88), rgba(15,30,46,0.72)); } }
 
     .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 4px; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; transition: transform 0.2s, background 0.2s, color 0.2s; border: 1.5px solid transparent; }
     .btn-primary { background: var(--accent); color: #fff; }
@@ -149,24 +155,9 @@
     .btn-meli:hover { background: #ffe600; border-color: #ffe600; transform: translateY(-2px); color: #2d3277; }
     .btn svg { width: 16px; height: 16px; }
 
-    .hero-visual { position: relative; aspect-ratio: 4/5; border-radius: 8px; overflow: hidden; }
-    .hero-visual svg { width: 100%; height: 100%; display: block; }
-    .hero-stamp {
-      position: absolute; top: 24px; left: 24px;
-      background: var(--bg); color: var(--ink);
-      font-family: var(--display); font-weight: 800;
-      padding: 14px 18px; border-radius: 4px;
-      box-shadow: 0 10px 30px rgba(15,30,46,0.18);
-      display: flex; flex-direction: column; line-height: 1;
-      z-index: 3;
-    }
-    .hero-stamp .big { font-size: 38px; color: var(--accent); margin-bottom: 4px; }
-    .hero-stamp .sub { font-family: var(--sans); font-weight: 600; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); }
-    .vertical-label { position: absolute; left: -10px; top: 50%; transform: translateY(-50%) rotate(-90deg); transform-origin: left center; font-size: 11px; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ink-mute); white-space: nowrap; }
-    @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } .hero-visual { max-width: 460px; margin: 0 auto; } .vertical-label { display: none; } }
 
     /* ========= STATS ========= */
-    .stats { background: var(--ink); color: var(--bg); padding: 56px 0; margin-top: 24px; }
+    .stats { background: var(--ink); color: var(--bg); padding: 56px 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
     .stat { padding: 0 16px; border-left: 1px solid rgba(241,235,222,0.16); }
     .stat:first-child { border-left: 0; }
@@ -444,32 +435,20 @@
 
   <!-- ========= HERO ========= -->
   <section class="hero">
-    <div class="vertical-label">EST. 1989 · BARCOPLAST · TIGRE</div>
-    <div class="wrap hero-grid">
-      <div class="reveal">
-        <div class="eyebrow">Desde 1989 · Tigre</div>
-        <h1>Resina <em>epoxi</em> y poliéster para tu proyecto</h1>
-        <p class="lead">Materiales para pisos, mesas, arte con resina, piezas de fibra de vidrio y náutica. Te ayudamos a elegir el producto correcto para tu trabajo y te lo enviamos a todo el país desde Tigre.</p>
-        <div class="hero-ctas">
+    <div class="hero-bg" aria-hidden="true">
+      <video src="portada-piso-epoxi.mp4" poster="portada-piso-epoxi.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    </div>
+    <div class="wrap">
+      <h1>Resinas epoxi y poliéster para obra, industria y náutica</h1>
+      <p class="lead">Proveemos resinas, fibra de vidrio y materiales compuestos desde 1989. Asesoramiento técnico y envíos a todo el país desde Tigre, Buenos Aires.</p>
+      <div class="hero-ctas">
           <a class="btn btn-primary" data-track="hero" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20asesoramiento%20para%20elegir%20una%20resina." target="_blank" rel="noopener">
             Consultar por WhatsApp
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-meli" data-ml="hero" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18l-2 12H5L3 6zm2.4 2l1.4 8h10.4l1.4-8H5.4zM9 19a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
-            Comprar en Mercado Libre
-          </a>
-          <a class="btn btn-ghost" href="#proyectos">Elegir por proyecto</a>
-        </div>
+          <a class="btn btn-ghost" href="#productos">Ver productos</a>
       </div>
-      <!-- Hero illustration: nautical/industrial -->
-      <div class="hero-visual reveal">
-        <img src="kit-piso-epoxi.jpg" alt="Resina Epoxi para pisos BARCOPLAST de 1 litro, Adhesivo Tacurú, catalizador y rodillo" class="hero-img" fetchpriority="high" />
-        <div class="hero-stamp">
-          <span class="sub">Desde</span>
-          <span class="big">1989</span>
-        </div>
-      </div>
+      <a class="hero-ml" data-ml="hero" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">También podés comprar en Mercado Libre</a>
     </div>
   </section>
 
