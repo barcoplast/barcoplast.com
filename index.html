@@ -13,7 +13,7 @@
   <meta property="og:description" content="Materiales para pisos, mesas, arte con resina, fibra de vidrio y náutica. Local en Tigre y envíos a todo el país." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.barcoplast.com/" />
-  <meta property="og:image" content="https://www.barcoplast.com/kit-piso-epoxi.jpg" />
+  <meta property="og:image" content="https://www.barcoplast.com/portada-piso-epoxi.jpg" />
   <meta property="og:locale" content="es_AR" />
 
   <script type="application/ld+json">
@@ -23,7 +23,7 @@
     "name": "BARCOPLAST",
     "url": "https://www.barcoplast.com/",
     "logo": "https://www.barcoplast.com/logo.png",
-    "image": "https://www.barcoplast.com/kit-piso-epoxi.jpg",
+    "image": "https://www.barcoplast.com/portada-piso-epoxi.jpg",
     "email": "barcoplast@gmail.com",
     "telephone": "+54 11 7114-4557",
     "address": {
@@ -45,31 +45,30 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Manrope:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --bg: #f1ebde;
-      --bg-2: #e8e0cf;
+      --bg: #f5f7f9;
+      --bg-2: #e8edf2;
       --ink: #0f1e2e;
       --ink-soft: #1c2f44;
       --ink-mute: #4a5b6f;
-      --accent: #c8421e;
-      --accent-soft: #e35a32;
-      --amber: #d9a441;
+      --accent: #1552a8;
+      --accent-soft: #2f6fc7;
+      --amber: #9cc3f2;
       --rule: rgba(15, 30, 46, 0.14);
       --rule-soft: rgba(15, 30, 46, 0.08);
       --max: 1240px;
       --gutter: clamp(20px, 4vw, 56px);
       --sans: "Manrope", system-ui, sans-serif;
       --display: "Big Shoulders Display", "Manrope", sans-serif;
-      --serif: "Fraunces", Georgia, serif;
+      --serif: var(--sans);
     }
 
 
     /* ====== IMAGES ====== */
     .brand-logo { height: 38px; width: auto; display: block; }
-    .hero-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -99,12 +98,13 @@
     /* ========= TOPBAR ========= */
     .topbar {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(241, 235, 222, 0.85);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: saturate(140%) blur(10px);
       -webkit-backdrop-filter: saturate(140%) blur(10px);
       border-bottom: 1px solid var(--rule-soft);
     }
     .topbar-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; }
+    @media (max-width: 880px), (min-width: 1200px) { .topbar-inner { padding: 16px var(--gutter); } }
     .brand { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: 0.02em; color: var(--ink); }
     .brand-mark {
       width: 42px; height: 42px;
@@ -131,14 +131,20 @@
     @media (max-width: 880px) { .nav { display: none; } .topbar .label-long { display: none; } .brand .est { display: none; } }
 
     /* ========= HERO ========= */
-    .hero { position: relative; padding: clamp(60px, 9vw, 110px) 0 clamp(40px, 6vw, 80px); }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(30px, 6vw, 80px); align-items: center; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; }
-    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
-    .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(50px, 7.5vw, 104px); line-height: 0.92; letter-spacing: -0.015em; margin: 0 0 28px; color: var(--ink); }
-    .hero h1 em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--accent); font-size: 0.92em; }
-    .hero p.lead { font-size: clamp(16px, 1.4vw, 19px); color: var(--ink-soft); max-width: 520px; margin: 0 0 36px; line-height: 1.6; }
+    .hero { position: relative; overflow: hidden; background: var(--ink); color: #fff; padding: 0; display: flex; align-items: center; min-height: min(78vh, 720px); }
+    .hero .wrap { width: 100%; padding-top: clamp(64px, 9vw, 110px); padding-bottom: clamp(64px, 9vw, 110px); }
+    .hero-bg { position: absolute; inset: 0; background: url("portada-piso-epoxi.jpg") 70% 50% / cover; }
+    .hero-bg video { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; display: block; }
+    .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,30,46,0.94) 0%, rgba(15,30,46,0.82) 42%, rgba(15,30,46,0.30) 100%); }
+    .hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(42px, 5.6vw, 76px); line-height: 1; margin: 0 0 24px; max-width: 13em; text-wrap: balance; }
+    .hero p.lead { font-size: clamp(16px, 1.4vw, 19px); color: rgba(255,255,255,0.86); max-width: 540px; margin: 0 0 34px; line-height: 1.6; }
     .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero .btn-primary:hover { background: #fff; color: var(--ink); }
+    .hero .btn-ghost { color: #fff; border-color: rgba(255,255,255,0.6); }
+    .hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+    .hero-ml { display: inline-block; margin-top: 22px; font-size: 14px; color: rgba(255,255,255,0.86); text-decoration: underline; text-underline-offset: 4px; }
+    .hero-ml:hover { color: #fff; }
+    @media (max-width: 880px) { .hero-bg::after { background: linear-gradient(180deg, rgba(15,30,46,0.88), rgba(15,30,46,0.72)); } }
 
     .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 4px; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; transition: transform 0.2s, background 0.2s, color 0.2s; border: 1.5px solid transparent; }
     .btn-primary { background: var(--accent); color: #fff; }
@@ -149,29 +155,14 @@
     .btn-meli:hover { background: #ffe600; border-color: #ffe600; transform: translateY(-2px); color: #2d3277; }
     .btn svg { width: 16px; height: 16px; }
 
-    .hero-visual { position: relative; aspect-ratio: 4/5; border-radius: 8px; overflow: hidden; }
-    .hero-visual svg { width: 100%; height: 100%; display: block; }
-    .hero-stamp {
-      position: absolute; top: 24px; left: 24px;
-      background: var(--bg); color: var(--ink);
-      font-family: var(--display); font-weight: 800;
-      padding: 14px 18px; border-radius: 4px;
-      box-shadow: 0 10px 30px rgba(15,30,46,0.18);
-      display: flex; flex-direction: column; line-height: 1;
-      z-index: 3;
-    }
-    .hero-stamp .big { font-size: 38px; color: var(--accent); margin-bottom: 4px; }
-    .hero-stamp .sub { font-family: var(--sans); font-weight: 600; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); }
-    .vertical-label { position: absolute; left: -10px; top: 50%; transform: translateY(-50%) rotate(-90deg); transform-origin: left center; font-size: 11px; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ink-mute); white-space: nowrap; }
-    @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } .hero-visual { max-width: 460px; margin: 0 auto; } .vertical-label { display: none; } }
 
     /* ========= STATS ========= */
-    .stats { background: var(--ink); color: var(--bg); padding: 56px 0; margin-top: 24px; }
+    .stats { background: var(--ink); color: var(--bg); padding: 56px 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-    .stat { padding: 0 16px; border-left: 1px solid rgba(241,235,222,0.16); }
+    .stat { padding: 0 16px; border-left: 1px solid rgba(255,255,255,0.16); }
     .stat:first-child { border-left: 0; }
     .stat-num { font-family: var(--display); font-weight: 900; font-size: clamp(48px, 7vw, 76px); line-height: 1; color: var(--amber); letter-spacing: -0.01em; }
-    .stat-label { font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(241,235,222,0.7); margin-top: 12px; }
+    .stat-label { font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-top: 12px; }
     @media (max-width: 720px) { .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 32px 16px; } .stat:nth-child(3) { border-left: 0; } }
 
     /* ========= SECTIONS ========= */
@@ -212,7 +203,7 @@
     .app { background: var(--bg); padding: 40px 32px; transition: background 0.3s; }
     .app:hover { background: var(--ink); color: var(--bg); }
     .app:hover .app-icon { background: var(--accent); color: #fff; }
-    .app:hover .app-desc { color: rgba(241,235,222,0.7); }
+    .app:hover .app-desc { color: rgba(255,255,255,0.7); }
     .app-icon { width: 56px; height: 56px; background: var(--ink); color: var(--amber); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 22px; transition: background 0.3s, color 0.3s; }
     .app-icon svg { width: 28px; height: 28px; }
     .app-title { font-family: var(--display); font-weight: 800; font-size: 26px; line-height: 1; margin: 0 0 10px; }
@@ -225,12 +216,12 @@
     .why .section-title { color: var(--bg); }
     .why .section-title em { color: var(--amber); }
     .why .section-num { color: var(--amber); }
-    .why .section-intro { color: rgba(241,235,222,0.75); }
-    .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: rgba(241,235,222,0.14); border: 1px solid rgba(241,235,222,0.14); }
+    .why .section-intro { color: rgba(255,255,255,0.75); }
+    .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.14); }
     .why-item { background: var(--ink); padding: 36px; display: flex; gap: 22px; align-items: flex-start; }
     .why-num { font-family: var(--display); font-weight: 800; font-size: 28px; color: var(--accent-soft); flex-shrink: 0; }
     .why-content h3 { font-family: var(--display); font-weight: 800; font-size: 22px; margin: 0 0 8px; color: var(--bg); }
-    .why-content p { font-size: 14px; line-height: 1.6; color: rgba(241,235,222,0.7); margin: 0; }
+    .why-content p { font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.7); margin: 0; }
     @media (max-width: 720px) { .why-grid { grid-template-columns: 1fr; } }
 
     /* ========= TESTIMONIOS ========= */
@@ -272,12 +263,12 @@
     .cta-final .btn-outline:hover { background: #fff; color: var(--accent); border-color: #fff; }
 
     /* ========= FOOTER ========= */
-    footer { background: var(--ink); color: rgba(241,235,222,0.7); padding: 70px 0 30px; }
-    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 50px; border-bottom: 1px solid rgba(241,235,222,0.14); }
+    footer { background: var(--ink); color: rgba(255,255,255,0.7); padding: 70px 0 30px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 50px; border-bottom: 1px solid rgba(255,255,255,0.14); }
     .footer-brand .brand { color: var(--bg); }
     .footer-brand p { font-size: 14px; line-height: 1.6; max-width: 320px; margin: 22px 0; }
     .footer-social { display: flex; gap: 10px; }
-    .footer-social a { width: 38px; height: 38px; border: 1px solid rgba(241,235,222,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+    .footer-social a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: background 0.2s, color 0.2s, border-color 0.2s; }
     .footer-social a:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
     .footer-social svg { width: 16px; height: 16px; }
     .footer-col h4 { font-family: var(--display); font-weight: 700; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bg); margin: 0 0 18px; }
@@ -285,7 +276,7 @@
     .footer-col li { margin-bottom: 10px; }
     .footer-col a { font-size: 14px; transition: color 0.2s; }
     .footer-col a:hover { color: var(--amber); }
-    .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; flex-wrap: wrap; gap: 16px; font-size: 12px; color: rgba(241,235,222,0.5); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; flex-wrap: wrap; gap: 16px; font-size: 12px; color: rgba(255,255,255,0.5); }
     @media (max-width: 880px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 540px) { .footer-grid { grid-template-columns: 1fr; } }
 
@@ -416,6 +407,23 @@
     .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
     .reveal.in { opacity: 1; transform: translateY(0); }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } .reveal { opacity: 1; transform: none; } }
+    /* ========= ESTILO SOBRIO ========= */
+    body::before { display: none; }
+    .hero { min-height: calc(100vh - 74px); min-height: calc(100svh - 74px); }
+    .cta-pill, .chip, .pres, .cat-label { border-radius: 4px; }
+    .btn-meli, .btn-meli:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn-meli:hover { background: var(--accent); border-color: var(--accent); }
+    .btn-wa { background: #fff; color: var(--ink); border-color: var(--ink); }
+    .btn-wa:hover { background: var(--ink); color: #fff; }
+    .cta-final { background: var(--accent); }
+    .cta-final .btn-meli { background: transparent; border-color: rgba(255,255,255,0.6); }
+    .cta-final .btn-meli:hover { background: #fff; color: var(--ink); }
+    .hero .btn-primary { background: #1e66c9; }
+    .wa-float::after { display: none; }
+    .why-num { color: var(--amber); }
+    .card:hover { transform: none; }
+    .cat-block + .cat-block { margin-top: 64px; }
+    @media (max-width: 880px) { .hero { min-height: calc(100svh - 74px); } }
   </style>
 </head>
 <body>
@@ -444,32 +452,20 @@
 
   <!-- ========= HERO ========= -->
   <section class="hero">
-    <div class="vertical-label">EST. 1989 · BARCOPLAST · TIGRE</div>
-    <div class="wrap hero-grid">
-      <div class="reveal">
-        <div class="eyebrow">Desde 1989 · Tigre</div>
-        <h1>Resina <em>epoxi</em> y poliéster para tu proyecto</h1>
-        <p class="lead">Materiales para pisos, mesas, arte con resina, piezas de fibra de vidrio y náutica. Te ayudamos a elegir el producto correcto para tu trabajo y te lo enviamos a todo el país desde Tigre.</p>
-        <div class="hero-ctas">
+    <div class="hero-bg" aria-hidden="true">
+      <video src="portada-piso-epoxi.mp4" poster="portada-piso-epoxi.jpg" muted loop playsinline autoplay preload="metadata"></video>
+    </div>
+    <div class="wrap">
+      <h1>Resinas epoxi y poliéster para obra, industria y náutica</h1>
+      <p class="lead">Proveemos resinas, fibra de vidrio y materiales compuestos desde 1989. Asesoramiento técnico y envíos a todo el país desde Tigre, Buenos Aires.</p>
+      <div class="hero-ctas">
           <a class="btn btn-primary" data-track="hero" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20asesoramiento%20para%20elegir%20una%20resina." target="_blank" rel="noopener">
             Consultar por WhatsApp
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-meli" data-ml="hero" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18l-2 12H5L3 6zm2.4 2l1.4 8h10.4l1.4-8H5.4zM9 19a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
-            Comprar en Mercado Libre
-          </a>
-          <a class="btn btn-ghost" href="#proyectos">Elegir por proyecto</a>
-        </div>
+          <a class="btn btn-ghost" href="#productos">Ver productos</a>
       </div>
-      <!-- Hero illustration: nautical/industrial -->
-      <div class="hero-visual reveal">
-        <img src="kit-piso-epoxi.jpg" alt="Resina Epoxi para pisos BARCOPLAST de 1 litro, Adhesivo Tacurú, catalizador y rodillo" class="hero-img" fetchpriority="high" />
-        <div class="hero-stamp">
-          <span class="sub">Desde</span>
-          <span class="big">1989</span>
-        </div>
-      </div>
+      <a class="hero-ml" data-ml="hero" href="https://listado.mercadolibre.com.ar/_CustId_1337478280" target="_blank" rel="noopener">También podés comprar en Mercado Libre</a>
     </div>
   </section>
 
@@ -491,7 +487,7 @@
       <div class="section-head reveal">
         <div>
           <div class="section-num">ELEGÍ POR PROYECTO</div>
-          <h2 class="section-title">¿Qué querés <em>hacer?</em></h2>
+          <h2 class="section-title">¿Qué querés hacer?</h2>
         </div>
         <p class="section-intro">Cada trabajo lleva un material distinto. Elegí tu proyecto y te mostramos qué productos sirven, o escribinos y te asesoramos sin cargo.</p>
       </div>
@@ -567,8 +563,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="section-num">01 — CATÁLOGO</div>
-          <h2 class="section-title">Nuestros <em>productos</em></h2>
+          <div class="section-num">CATÁLOGO</div>
+          <h2 class="section-title">Nuestros productos</h2>
         </div>
         <p class="section-intro">Comprá en Mercado Libre con tu cuenta, o escribinos por WhatsApp y te pasamos precio y costo de envío.</p>
       </div>
@@ -887,9 +883,8 @@
     <div class="wrap pisos-grid">
       <div class="reveal">
         <div class="section-num">PISOS EPOXI</div>
-        <h2 class="section-title">Calculá cuánta resina <em>necesitás</em></h2>
+        <h2 class="section-title">Calculá cuánta resina necesitás</h2>
         <p class="section-intro" style="margin-top: 20px;">La Resina Epoxi para pisos rinde <strong>4 m² por litro por mano</strong>. Poné tus metros y te mostramos los litros y la presentación que conviene.</p>
-        <img class="pisos-pres" src="epoxi-pisos-presentaciones.jpg" alt="Presentaciones de Resina Epoxi para pisos: 1 litro rinde 4 m², 4 litros 16 m², 10 litros 40 m² y 20 litros 80 m² por mano" loading="lazy" decoding="async" />
         <ul class="pisos-steps">
           <li><b>1</b><span>Medí largo × ancho de cada ambiente y sumalos.</span></li>
           <li><b>2</b><span>Contanos sobre qué vas a aplicar: carpeta de cemento, cerámica u otra.</span></li>
@@ -916,7 +911,7 @@
       <div class="colores-grid">
         <div class="reveal">
           <div class="section-num">PALETA DE COLORES</div>
-          <h2 class="section-title">Más de 90 <em>colores</em></h2>
+          <h2 class="section-title">Más de 90 colores</h2>
           <p class="section-intro" style="margin-top: 20px;">Colores de alta calidad, compatibles con resinas epoxi. También tenemos grises para pisos: Ártico, Perla, Ágata, Marengo, Pizarra y Basalto.</p>
           <p class="form-hint" style="margin-top: 14px;">Los colores pueden variar según la pantalla. Si necesitás un color que no está en la lista, consultanos.</p>
           <div class="hero-ctas" style="margin-top: 24px;">
@@ -934,7 +929,7 @@
       <div class="section-head reveal">
         <div>
           <div class="section-num">TRABAJOS</div>
-          <h2 class="section-title">Hecho con <em>resina epoxi</em></h2>
+          <h2 class="section-title">Hecho con resina epoxi</h2>
         </div>
         <p class="section-intro">Pisos, mesadas y muebles terminados con resina epoxi BARCOPLAST.</p>
       </div>
@@ -965,7 +960,7 @@
       <div class="section-head reveal">
         <div>
           <div class="section-num">PASO A PASO</div>
-          <h2 class="section-title">Cómo <em>comprar</em></h2>
+          <h2 class="section-title">Cómo comprar</h2>
         </div>
         <p class="section-intro">Comprá online o con atención directa, como te quede más cómodo.</p>
       </div>
@@ -994,8 +989,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="section-num">02 — APLICACIONES</div>
-          <h2 class="section-title">¿Para qué <em>se usa?</em></h2>
+          <div class="section-num">APLICACIONES</div>
+          <h2 class="section-title">¿Para qué se usa?</h2>
         </div>
         <p class="section-intro">Nuestros materiales están presentes en los rubros más exigentes de Argentina, desde astilleros hasta talleres de arte resinado.</p>
       </div>
@@ -1040,8 +1035,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="section-num">03 — NOSOTROS</div>
-          <h2 class="section-title">Desde <em>1989</em></h2>
+          <div class="section-num">NOSOTROS</div>
+          <h2 class="section-title">Desde 1989</h2>
         </div>
         <p class="section-intro">Desde 1989 abastecemos a la industria náutica, construcción y manufactura de Argentina con materiales de alta calidad.</p>
       </div>
@@ -1062,8 +1057,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="section-num">04 — CLIENTES</div>
-          <h2 class="section-title">¿Ya compraste? <em>Contanos</em></h2>
+          <div class="section-num">CLIENTES</div>
+          <h2 class="section-title">¿Ya compraste? Contanos</h2>
         </div>
         <p class="section-intro">Tu opinión ayuda a otros a elegir. Dejá tu reseña en Google o mirá nuestros trabajos en Instagram.</p>
       </div>
@@ -1071,7 +1066,7 @@
         <div class="review-box reveal">
           <h3>Dejanos tu reseña</h3>
           <p>Contá cómo te fue con el producto y la atención. Te lleva un minuto.</p>
-          <a class="btn btn-primary" data-track="resena" href="https://g.page/r/CTxYUjwMU17xEBM/review" target="_blank" rel="noopener">Escribir reseña en Google ⭐</a>
+          <a class="btn btn-primary" data-track="resena" href="https://g.page/r/CTxYUjwMU17xEBM/review" target="_blank" rel="noopener">Escribir reseña en Google</a>
         </div>
         <div class="review-box reveal">
           <h3>Leé las reseñas</h3>
@@ -1092,8 +1087,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="section-num">05 — UBICACIÓN</div>
-          <h2 class="section-title">Visitanos en <em>Tigre</em></h2>
+          <div class="section-num">UBICACIÓN</div>
+          <h2 class="section-title">Visitanos en Tigre</h2>
         </div>
         <p class="section-intro">Estamos en Av. Italia 1219, Tigre. Acercate al local o coordiná tu envío a cualquier punto del país.</p>
       </div>
@@ -1125,7 +1120,7 @@
           <div class="ubic-actions">
             <a class="btn btn-primary" href="https://maps.google.com/?q=Avenida+Italia+1219,+Tigre,+Buenos+Aires,+Argentina" target="_blank" rel="noopener">Abrir en Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
             <a class="btn btn-ghost" href="https://viacargo.com.ar/cotizar-envio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 17h6V8h-3l-3-4H4v13h2"/><circle cx="8" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg> Cotizar envío (Vía Cargo)</a>
-            <a class="btn btn-ghost" href="https://g.page/r/CTxYUjwMU17xEBM/review" target="_blank" rel="noopener">Dejanos una reseña ⭐</a>
+            <a class="btn btn-ghost" href="https://g.page/r/CTxYUjwMU17xEBM/review" target="_blank" rel="noopener">Dejanos una reseña</a>
           </div>
         </div>
         <div class="ubic-map">
@@ -1138,7 +1133,7 @@
   <!-- ========= CTA FINAL ========= -->
   <section id="contacto" class="cta-final">
     <div class="wrap">
-      <h2>¿Listo para cotizar <em>tu proyecto?</em></h2>
+      <h2>¿Listo para cotizar tu proyecto?</h2>
       <p>Respondemos en minutos. Asesoramiento técnico gratuito para ayudarte a elegir el material correcto.</p>
       <div class="btns">
         <a class="btn btn-white" href="https://api.whatsapp.com/send?phone=541171144557&text=Hola!%20Quiero%20consultar%20sobre%20sus%20resinas%20y%20precios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.3 3.1c.2.2 2.2 3.4 5.4 4.7 3.2 1.3 3.2.9 3.8.8.6-.1 1.7-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.5 5.7 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg> Escribir por WhatsApp</a>
@@ -1201,7 +1196,7 @@
       </div>
       <div class="footer-bottom">
         <div>© <span id="year"></span> BARCOPLAST — Todos los derechos reservados</div>
-        <div>Resinas Poliéster y Epoxi · Tigre, Argentina 🇦🇷</div>
+        <div>Resinas Poliéster y Epoxi · Tigre, Argentina</div>
       </div>
     </div>
   </footer>
